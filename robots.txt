@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://castillocruz.dev/sitemap.xml
